@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-12-04T16:53:42.175Z",
+  "count": 2,
+  "failures": [
+    {
+      "project": "behaviors",
+      "title": "renders without errors",
+      "file": "components/tooltip.spec.ts",
+      "line": 11,
+      "error": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation.",
+      "stack": "at injectAndScan (D:\\a\\wb-starter\\wb-starter\\tests\\helpers\\inject-and-scan.ts:65:14)\nat D:\\a\\wb-starter\\wb-starter\\tests\\components\\tooltip.spec.ts:26:5",
+      "snippet": "   at helpers\\inject-and-scan.ts:65\n\n  63 |   }\n  64 |\n> 65 |   await page.evaluate(async (id) => {\n     |              ^\n  66 |     await (window as any).WB.scan(document.getElementById(id));\n  67 |   }, containerId);\n  68 |",
+      "attachments": [
+        {
+          "name": "protocol-errors",
+          "contentType": "text/plain",
+          "body": "+1125ms Runtime.callFunctionOn: Promise was collected\n"
+        },
+        {
+          "name": "page-lifecycle",
+          "contentType": "text/plain",
+          "body": "[page http://localhost:3000/demos/test-harness.html]\n+173ms Page.frameStoppedLoading main-frame\n+176ms Page.lifecycleEvent commit main-frame\n+176ms Page.lifecycleEvent DOMContentLoaded main-frame\n+176ms Page.lifecycleEvent load main-frame\n+176ms Page.lifecycleEvent networkAlmostIdle main-frame\n+176ms Page.lifecycleEvent networkIdle main-frame\n+176ms Runtime.executionContextCreated #1 main world main-frame origin=://\n+186ms Runtime.executionContextCreated #2 isolated \"__playwright_utility_world_page@5802f72c…\" main-frame origin=-\n+186ms Page.frameStartedLoading main-frame\n+245ms Page.lifecycleEvent init main-frame\n+245ms Runtime.executionContextsCleared\n+245ms Page.frameNavigated main-frame Navigation http://localhost:3000/demos/test-harness.html\n+321ms Runtime.executionContextCreated #3 main world main-frame origin=http://localhost:3000\n+321ms Runtime.executionContextCreated #4 isolated \"__playwright_utility_world_page@5802f72c…\" main-frame origin=://\n+658ms Page.lifecycleEvent firstMeaningfulPaintCandidate main-frame\n+658ms Page.lifecycleEvent firstContentfulPaint main-frame\n+658ms Page.lifecycleEvent firstPaint main-frame\n+990ms Page.lifecycleEvent DOMContentLoaded main-frame\n+991ms Page.lifecycleEvent load main-frame\n+991ms Page.frameStoppedLoading main-frame\n+1081ms Page.lifecycleEvent firstMeaningfulPaintCandidate main-frame\n"
+        },
+        {
+          "name": "page-death",
+          "contentType": "text/plain",
+          "body": "main world alive (heartbeat running) — app-level hang\nheartbeat: 9 -> 14 over 484ms, last beat at +1608ms, read at +1641ms\npage lifecycle events: pageshow@+973ms\nmain-world evaluate: answered\nWB.pendingBehaviors: \"nothing\"\nWB.flowTrace() last 30:\n  inject(el=<span #5>, behavior=tooltip)\n  inject(el=<span #6>, behavior=tooltip)\n  inject(el=<span #7>, behavior=tooltip)\n  inject(el=<span #8>, behavior=tooltip)\n  inject(el=<span #9>, behavior=tooltip)\n  scan(root=<div id=\"test-*\">, eager=false)\n  lazyInject(el=<span #2>, behavior=tooltip)\n  lazyInject(el=<span #3>, behavior=tooltip)\n  lazyInject(el=<span #4>, behavior=tooltip)\n  lazyInject(el=<span #5>, behavior=tooltip)\n  lazyInject(el=<span #6>, behavior=tooltip)\n  lazyInject(el=<span #7>, behavior=tooltip)\n  lazyInject(el=<span #8>, behavior=tooltip)\n  lazyInject(el=<span #9>, behavior=tooltip)\n  buildSchemaIfNeeded(el=<span #2>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #3>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #4>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #5>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #6>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #7>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #8>, schema=tooltip)\n  buildSchemaIfNeeded(el=<span #9>, schema=tooltip)\n  inject(el=<span #2>, behavior=tooltip)\n  inject(el=<span #3>, behavior=tooltip)\n  inject(el=<span #4>, behavior=tooltip)\n  inject(el=<span #5>, behavior=tooltip)\n  inject(el=<span #6>, behavior=tooltip)\n  inject(el=<span #7>, behavior=tooltip)\n  inject(el=<span #8>, behavior=tooltip)\n  inject(el=<span #9>, behavior=tooltip)\n"
+        },
+        {
+          "name": "network",
+          "contentType": "text/plain",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\components-tooltip-tooltip-Behavior-renders-without-errors-behaviors\\attachments\\network-e572ae62faf26c41d44edec58bda05f6d31aba61.txt"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\components-tooltip-tooltip-Behavior-renders-without-errors-behaviors\\error-context.md"
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\components-tooltip-tooltip-Behavior-renders-without-errors-behaviors\\trace.zip"
+        }
+      ],
+      "retry": 0
+    },
+    {
+      "project": "mobile-validation-pixel",
+      "title": "screenshot: Cards Demo",
+      "file": "mobile/mobile-validation.spec.ts",
+      "line": 90,
+      "error": "Test timeout of 30000ms exceeded.",
+      "attachments": [
+        {
+          "name": "protocol-errors",
+          "contentType": "text/plain",
+          "body": "(the browser answered no Runtime/Page call with an error)\n"
+        },
+        {
+          "name": "page-lifecycle",
+          "contentType": "text/plain",
+          "body": "[page http://localhost:3000/demos/site/cards.html]\n+177ms Page.frameStoppedLoading main-frame\n+177ms Page.lifecycleEvent commit main-frame\n+177ms Page.lifecycleEvent DOMContentLoaded main-frame\n+177ms Page.lifecycleEvent load main-frame\n+177ms Page.lifecycleEvent networkAlmostIdle main-frame\n+177ms Page.lifecycleEvent networkIdle main-frame\n+178ms Runtime.executionContextCreated #1 main world main-frame origin=://\n+197ms Runtime.executionContextCreated #2 isolated \"__playwright_utility_world_page@77f04e07…\" main-frame origin=-\n+198ms Page.frameStartedLoading main-frame\n+226ms Page.lifecycleEvent init main-frame\n+226ms Runtime.executionContextsCleared\n+226ms Page.frameNavigated main-frame Navigation http://localhost:3000/demos/site/cards.html\n+226ms Runtime.executionContextCreated #3 main world main-frame origin=http://localhost:3000\n+226ms Runtime.executionContextCreated #4 isolated \"__playwright_utility_world_page@77f04e07…\" main-frame origin=://\n+3022ms Page.lifecycleEvent firstMeaningfulPaintCandidate main-frame\n+3022ms Page.lifecycleEvent firstContentfulPaint main-frame\n+3022ms Page.lifecycleEvent firstPaint main-frame\n+3088ms Page.lifecycleEvent DOMContentLoaded main-frame\n+3092ms Page.lifecycleEvent load main-frame\n+3092ms Page.frameStoppedLoading main-frame\n+5657ms Page.lifecycleEvent firstImagePaint main-frame\n+13095ms Page.lifecycleEvent networkAlmostIdle main-frame\n+13109ms Page.lifecycleEvent firstMeaningfulPaint main-frame\n+13128ms Page.lifecycleEvent networkIdle main-frame\n"
+        },
+        {
+          "name": "network",
+          "contentType": "text/plain",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\mobile-validation-screenshot-Cards-Demo-mobile-validation-pixel\\attachments\\network-613ed41d1f6a10d8f561e11c423fc9382c8855e5.txt"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\mobile-validation-screenshot-Cards-Demo-mobile-validation-pixel\\error-context.md"
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\mobile-validation-screenshot-Cards-Demo-mobile-validation-pixel\\trace.zip"
+        }
+      ],
+      "retry": 0
+    }
+  ]
+}

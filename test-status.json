@@ -1,0 +1,22 @@
+{
+  "source": "nightly",
+  "state": "failed",
+  "total": 10029,
+  "passed": 9860,
+  "failed": 2,
+  "skipped": 167,
+  "completedAt": "2026-12-04T16:53:42.175Z",
+  "updatedAt": "2026-12-04T16:53:42.175Z",
+  "commit": "059d7924709a9974fd2696864d16d860a4c57d2e",
+  "runUrl": "https://github.com/CieloVistaSoftware/wb-starter/actions/runs/47376638704",
+  "failures": [
+    {
+      "file": "components/tooltip.spec.ts",
+      "name": "renders without errors"
+    },
+    {
+      "file": "mobile/mobile-validation.spec.ts",
+      "name": "screenshot: Cards Demo"
+    }
+  ]
+}
