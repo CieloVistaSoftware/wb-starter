@@ -1,0 +1,43 @@
+{
+  "timestamp": "2027-01-02T08:21:18.067Z",
+  "count": 1,
+  "failures": [
+    {
+      "project": "integration",
+      "title": "all 50 examples parse as valid elements with zero x-error markers",
+      "file": "integration/playground-xbehaviors.spec.ts",
+      "line": 106,
+      "error": "Error: no example should carry an x-error attribute (behavior load/apply failure)\nexpect(received).toBe(expected) // Object.is equality\nExpected: 0\nReceived: 1",
+      "stack": "at D:\\a\\wb-starter\\wb-starter\\tests\\integration\\playground-xbehaviors.spec.ts:111:102",
+      "snippet": "  109 |     await settlePage(page, { timeout: 15000 });\n  110 |     const errorCount = await page.locator('#pg-preview [x-error]').count();\n> 111 |     expect(errorCount, 'no example should carry an x-error attribute (behavior load/apply failure)').toBe(0);\n      |                                                                                                      ^\n  112 |   });\n  113 | });\n  114 |",
+      "attachments": [
+        {
+          "name": "protocol-errors",
+          "contentType": "text/plain",
+          "body": "(the browser answered no Runtime/Page call with an error)\n"
+        },
+        {
+          "name": "page-lifecycle",
+          "contentType": "text/plain",
+          "body": "[page http://localhost:3000/demos/playground.html]\n+587ms Page.frameStoppedLoading main-frame\n+591ms Page.lifecycleEvent commit main-frame\n+591ms Page.lifecycleEvent DOMContentLoaded main-frame\n+593ms Page.lifecycleEvent load main-frame\n+593ms Page.lifecycleEvent networkAlmostIdle main-frame\n+593ms Page.lifecycleEvent networkIdle main-frame\n+593ms Runtime.executionContextCreated #1 main world main-frame origin=://\n+593ms Runtime.executionContextCreated #2 isolated \"__playwright_utility_world_page@ee8276d2…\" main-frame origin=-\n+597ms Page.frameStartedLoading main-frame\n+609ms Page.lifecycleEvent init main-frame\n+609ms Runtime.executionContextsCleared\n+610ms Page.frameNavigated main-frame Navigation http://localhost:3000/demos/playground.html\n+614ms Runtime.executionContextCreated #3 main world main-frame origin=http://localhost:3000\n+616ms Runtime.executionContextCreated #4 isolated \"__playwright_utility_world_page@ee8276d2…\" main-frame origin=://\n+904ms Page.lifecycleEvent firstMeaningfulPaintCandidate main-frame\n+904ms Page.lifecycleEvent firstContentfulPaint main-frame\n+904ms Page.lifecycleEvent firstPaint main-frame\n+1052ms Page.lifecycleEvent DOMContentLoaded main-frame\n+1052ms Page.lifecycleEvent load main-frame\n+1052ms Page.frameStoppedLoading main-frame\n+1066ms Page.lifecycleEvent firstMeaningfulPaintCandidate main-frame\n+1229ms Page.lifecycleEvent firstImagePaint main-frame\n+1786ms Page.lifecycleEvent networkAlmostIdle main-frame\n+1786ms Page.lifecycleEvent firstMeaningfulPaint main-frame\n+1786ms Page.lifecycleEvent networkIdle main-frame\n"
+        },
+        {
+          "name": "network",
+          "contentType": "text/plain",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\playground-xbehaviors-Play-06af1-s-with-zero-x-error-markers-integration\\attachments\\network-032c5bb3095ea8fe8062161a1bb520d13c8c0dc6.txt"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\playground-xbehaviors-Play-06af1-s-with-zero-x-error-markers-integration\\error-context.md"
+        },
+        {
+          "name": "trace",
+          "contentType": "application/zip",
+          "path": "D:\\a\\wb-starter\\wb-starter\\data\\playwright-output\\playground-xbehaviors-Play-06af1-s-with-zero-x-error-markers-integration\\trace.zip"
+        }
+      ],
+      "retry": 0
+    }
+  ]
+}
